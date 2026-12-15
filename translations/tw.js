@@ -51,12 +51,15 @@ window.translationChunks.tw = {
     member_omu_title: "好人好事 Dango",
     member_omu_intro: "最喜歡畫畫，待人溫和圓滑，喜歡玩遊戲但沒有很擅長",
     member_omu_details: "在食物喜好上面大多願意吃，只有少數幾樣食材不太敢吃，另外還喜歡彈吉他！",
+    member_omu_emoji: "Omu 的表符: 🎨",
     member_momiji_full_name: "Kumano Momiji",
     member_momiji_title: "元氣 Dango",
     member_momiji_intro: "Dango³ 的隊長，喜歡一切看起來好玩的事物！喜歡跟各式各樣的人當朋友！想跟很多很多人一起玩！",
     member_momiji_details: "最喜歡的東西是大家的笑容！<br>最討厭的東西是salmoooon！<br>希望 Dango³ 的存在能讓大家感到快樂！",
+    member_momiji_emoji: "Momiji 的表符: 🧸",
     member_sal_full_name: "salmoooon",
     member_sal_title: "中二 Dango",
     member_sal_intro: "那個你最後悔認識的爛朋友，當發現的時候已經太遲了…",
-    member_sal_details: "什麼都會一點，但又好像什麼都不會。莫名的把 Momiji 當成一切事物的假想敵<br>抽很多菸"
+    member_sal_details: "什麼都會一點，但又好像什麼都不會。莫名的把 Momiji 當成一切事物的假想敵<br>抽很多菸",
+    member_sal_emoji: "Sal 的表符: 😈"
 };
